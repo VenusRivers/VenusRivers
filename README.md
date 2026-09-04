@@ -3,7 +3,7 @@
 
 
 
-hi hello, im venus, but teddy also works! i am 18 and i use he/him and & it/its pronouns, im a gay and trans man. i likely have autism/adhd (probably both), so please be patient! i also misread things a lot, so if i make a mistake in reading something u say, please kindly correct me
+hi hello, im venus, but teddy also works! i am 19 and i use he/him and & it/its pronouns, im a gay and trans man. i likely have autism/adhd (probably both), so please be patient! i also misread things a lot, so if i make a mistake in reading something u say, please kindly correct me
 
 i dont think DNIs work but i will block you if i dont like you. dont be an asshole!
 
