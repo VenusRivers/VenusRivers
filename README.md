@@ -21,6 +21,6 @@ MADNESS COMBAT, HOLLOW KNIGHT, ULTRAKILL, UNDERTALE/DELTARUNE, THE POST TRAUMATI
 
 ![heart monitor](https://github.com/user-attachments/assets/01ce628f-c241-4509-8a79-264a6f1e3d4a)
 
-i HIGHLY suspect i have partial DID and have a 2bdamned fictive/am partly a 2bdamned fictive. kin doubles are fine as long as ur not weird or rude towards the character cus i cant help but take it personally. neither me nor the 2b fictive are our source, please treat us like a normal person. host is venus, 2b is barely around tbh
+i HIGHLY suspect i have partial DID and have a 2bdamned fictive/am partly a 2bdamned fictive. kin doubles are fine as long as ur not weird or rude towards the character cus i cant help but take it personally. neither me nor the 2b fictive are our source, please treat us like a normal person. venus is the host but we're kinda co-fronting/blurry all the time
 
 i also ship 2bhank and so its also kind of a selfship thing. hank yume doubles iwc pleas (nothing personal, he's just very very important to me yk how it is)
