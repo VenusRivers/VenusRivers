@@ -8,6 +8,7 @@ hi hello, im venus, but teddy also works! i am a 19 year old gay trans man, and 
 i HIGHLY suspect i have partial DID and have a 2bdamned fictive/am partly a 2bdamned fictive. kin doubles are fine as long as ur not weird or rude towards the character cus i cant help but take it personally. i also ship 2bhank and so its also kind of a selfship thing. hank yume doubles iwc pleas 
 
 i block freely but i REALLY dont like proshippers, bigots, etc. I WILL GET YOU
+
 ![heart monitor](https://github.com/user-attachments/assets/01ce628f-c241-4509-8a79-264a6f1e3d4a)
 
 
