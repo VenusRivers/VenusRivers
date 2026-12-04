@@ -5,7 +5,8 @@
 
 hi hello, im venus, but teddy also works! i am a 19 year old gay trans man, and i use he/it. i likely have autism/adhd (probably both), so please be patient! i also misread things a lot, so if i make a mistake in reading something u say, please kindly correct me
 
-i selfship from time to time, though my main f/o is hank from madness combat. doubles iwc lol. nothin personal. and i kin 2bdamned hardcore style. 2bhank is selfshipping 2 me
+i selfship from time to time, though my main f/o is hank from madness combat. doubles iwc lol. nothin personal.
+i also kin 2bdamned hardcore style. 2bhank is like selfshipping 2 me. doc kinnies are fine to int 
 
 i block freely but i REALLY dont like proshippers, bigots, etc. I WILL GET YOU
 ![heart monitor](https://github.com/user-attachments/assets/01ce628f-c241-4509-8a79-264a6f1e3d4a)
