@@ -23,4 +23,4 @@ MADNESS COMBAT, HOLLOW KNIGHT, ULTRAKILL, UNDERTALE/DELTARUNE, THE POST TRAUMATI
 
 i HIGHLY suspect i have partial DID and have a 2bdamned fictive/am partly a 2bdamned fictive. kin doubles are fine as long as ur not weird or rude towards the character cus i cant help but take it personally. neither me nor the 2b fictive are our source, please treat us like a normal person. host is venus, 2b is barely around tbh
 
-i also ship 2bhank and so its also kind of a selfship thing. hank yume doubles iwc pleas (nothing personal, he's just vert very important to me yk how it is)
+i also ship 2bhank and so its also kind of a selfship thing. hank yume doubles iwc pleas (nothing personal, he's just very very important to me yk how it is)
