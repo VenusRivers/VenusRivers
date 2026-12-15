@@ -5,7 +5,7 @@
 
 hi hello, im venus, but teddy also works! i am a 19 year old gay trans man, and i use he/it. i likely have autism/adhd (probably both), so please be patient! i also misread things a lot, so if i make a mistake in reading something u say, please kindly correct me
 
-i block freely but i REALLY dont like proshippers, bigots, syscourse bs, etc. I WILL GET YOU
+DNI proshippers, bigots, syscourse bs, lace/hornet shippers, countryhumans/hellaverse/TADC fandom, etc.
 
 ![heart monitor](https://github.com/user-attachments/assets/01ce628f-c241-4509-8a79-264a6f1e3d4a)
 
